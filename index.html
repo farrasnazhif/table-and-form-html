@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Form and Frame</title>
+  </head>
+  <body>
+    <h3>Tabel Data Mahasiswa</h3>
+    <table border="1" bgcolor="white">
+      <tr bgcolor="gray">
+        <th rowspan="2">No</th>
+        <th rowspan="2">NPM</th>
+        <th rowspan="2">Nama</th>
+        <th colspan="2">Nilai</th>
+      </tr>
+      <tr bgcolor="gray">
+        <th>UTS</th>
+        <th>EAS</th>
+      </tr>
+      <tr>
+        <td>1.</td>
+        <td align="left" width="80">06.100.001</td>
+        <td align="left" width="180" height="40">Amin A. Angkasa</td>
+        <td align="middle">70</td>
+        <td align="middle">80</td>
+      </tr>
+      <tr>
+        <td>2.</td>
+        <td align="left" width="80">06.100.002</td>
+        <td align="left" width="180" height="40">Beni B.Bernardi</td>
+        <td align="middle">70</td>
+        <td align="middle">80</td>
+      </tr>
+    </table>
+
+    <form>
+      <h3>Registration Form</h3>
+
+      <label>First Name</label><br />
+      <input type="name" name="name" /><br /><br />
+
+      <label>Last Name</label><br />
+      <input type="name" name="name" /><br /><br />
+
+      <label>Email</label><br />
+      <input type="email" name="email" /><br /><br />
+
+      <label>Password:</label><br />
+      <input type="password" name="password" /><br /><br />
+
+      <label>Retype Password</label><br />
+      <input type="password" name="password" /><br /><br />
+
+      <label>Contact</label><br />
+      <input type="text" name="contact" /><br /><br />
+
+      <label>Gender</label><br />
+      <select name="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+      </select>
+      <br />
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <frameset rows=30%,*>
+      <frame src="satu.html">
+<frameset cols=30%,*>
+<frame src="dua.html">
+<frame src="tiga.html">
+</frameset>
+</frameset>
+  </body>
+</html>
